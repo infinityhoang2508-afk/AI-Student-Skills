@@ -1,0 +1,15 @@
+numpy
+pandas
+matplotlib
+scikit-learn
+jupyter
+pytest
+# Optional modules — install when needed:
+# torch
+# torchvision
+# opencv-python
+# fastapi
+# uvicorn
+# transformers
+# sentence-transformers
+# mlflow
